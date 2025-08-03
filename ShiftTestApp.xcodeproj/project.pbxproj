@@ -6,8 +6,24 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		5D0835FB2E3F86D100576B97 /* XCTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5D0835FA2E3F86D100576B97 /* XCTest.framework */; platformFilter = ios; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5D0835F42E3F850200576B97 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5D0835582E3F741600576B97 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5D08355F2E3F741600576B97;
+			remoteInfo = ShiftTestApp;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		5D0835602E3F741600576B97 /* ShiftTestApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShiftTestApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5D0835F02E3F850200576B97 /* ShiftTestAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ShiftTestAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5D0835FA2E3F86D100576B97 /* XCTest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XCTest.framework; path = Platforms/iPhoneOS.platform/Developer/Library/Frameworks/XCTest.framework; sourceTree = DEVELOPER_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -29,6 +45,11 @@
 			path = ShiftTestApp;
 			sourceTree = "<group>";
 		};
+		5D0835F12E3F850200576B97 /* ShiftTestAppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ShiftTestAppTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -39,6 +60,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		5D0835ED2E3F850200576B97 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5D0835FB2E3F86D100576B97 /* XCTest.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -46,6 +75,8 @@
 			isa = PBXGroup;
 			children = (
 				5D0835622E3F741600576B97 /* ShiftTestApp */,
+				5D0835F12E3F850200576B97 /* ShiftTestAppTests */,
+				5D0835F92E3F86D100576B97 /* Frameworks */,
 				5D0835612E3F741600576B97 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -54,8 +85,17 @@
 			isa = PBXGroup;
 			children = (
 				5D0835602E3F741600576B97 /* ShiftTestApp.app */,
+				5D0835F02E3F850200576B97 /* ShiftTestAppTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		5D0835F92E3F86D100576B97 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				5D0835FA2E3F86D100576B97 /* XCTest.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -83,6 +123,29 @@
 			productReference = 5D0835602E3F741600576B97 /* ShiftTestApp.app */;
 			productType = "com.apple.product-type.application";
 		};
+		5D0835EF2E3F850200576B97 /* ShiftTestAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5D0835F62E3F850200576B97 /* Build configuration list for PBXNativeTarget "ShiftTestAppTests" */;
+			buildPhases = (
+				5D0835EC2E3F850200576B97 /* Sources */,
+				5D0835ED2E3F850200576B97 /* Frameworks */,
+				5D0835EE2E3F850200576B97 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5D0835F52E3F850200576B97 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5D0835F12E3F850200576B97 /* ShiftTestAppTests */,
+			);
+			name = ShiftTestAppTests;
+			packageProductDependencies = (
+			);
+			productName = ShiftTestAppTests;
+			productReference = 5D0835F02E3F850200576B97 /* ShiftTestAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -95,6 +158,10 @@
 				TargetAttributes = {
 					5D08355F2E3F741600576B97 = {
 						CreatedOnToolsVersion = 16.1;
+					};
+					5D0835EF2E3F850200576B97 = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 5D08355F2E3F741600576B97;
 					};
 				};
 			};
@@ -113,12 +180,20 @@
 			projectRoot = "";
 			targets = (
 				5D08355F2E3F741600576B97 /* ShiftTestApp */,
+				5D0835EF2E3F850200576B97 /* ShiftTestAppTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		5D08355E2E3F741600576B97 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5D0835EE2E3F850200576B97 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -135,7 +210,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		5D0835EC2E3F850200576B97 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5D0835F52E3F850200576B97 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5D08355F2E3F741600576B97 /* ShiftTestApp */;
+			targetProxy = 5D0835F42E3F850200576B97 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		5D0835742E3F741700576B97 /* Debug */ = {
@@ -150,9 +240,9 @@
 				INFOPLIST_FILE = ShiftTestApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -178,9 +268,9 @@
 				INFOPLIST_FILE = ShiftTestApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -313,6 +403,42 @@
 			};
 			name = Release;
 		};
+		5D0835F72E3F850200576B97 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5Z87ZC4QAX;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = IlyaVostrov.ShiftTestAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ShiftTestApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ShiftTestApp";
+			};
+			name = Debug;
+		};
+		5D0835F82E3F850200576B97 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5Z87ZC4QAX;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = IlyaVostrov.ShiftTestAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ShiftTestApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ShiftTestApp";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -330,6 +456,15 @@
 			buildConfigurations = (
 				5D0835742E3F741700576B97 /* Debug */,
 				5D0835752E3F741700576B97 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5D0835F62E3F850200576B97 /* Build configuration list for PBXNativeTarget "ShiftTestAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5D0835F72E3F850200576B97 /* Debug */,
+				5D0835F82E3F850200576B97 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
